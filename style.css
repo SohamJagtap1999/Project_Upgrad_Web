@@ -1,0 +1,14 @@
+.box{
+    transition-property: transform,box-shadow ;
+    cursor: pointer;
+    transition-duration: 0.1s;
+}
+
+.box:hover{
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+body{
+    background-color: rgb(217, 217, 216);
+}
